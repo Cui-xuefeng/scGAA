@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+sdist/
+wheels/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch 模型权重（体积较大）
+*.pth
+*.pt
+
+# TensorBoard 训练日志
+runs/
+
+# 注意：None/ 目录下的 mask.npy、node.csv、label_dictionary.csv 为预测必需文件，需上传
+# model-*.pth 已被上方 *.pth 规则忽略，可通过 README 中的网盘链接获取
+
+# 可视化输出图片需随仓库上传（README 引用）
+
+# 大型数据文件（超过 GitHub 100MB 限制，通过其他方式获取）
+data/*.h5ad
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+tmp/
+temp/
